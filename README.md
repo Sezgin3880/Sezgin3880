@@ -31,11 +31,6 @@ Most of this code lives in private company repositories.
 **Frameworks and runtimes:** Node.js, Vue, React, Laravel, Django<br>
 **Tools:** Git, GitLab CI/CD, Docker, Figma
 
-## Public projects
-
-- **[Integrating-third-parties](https://github.com/Sezgin3880/Integrating-third-parties)**: imports cities and hotels from a password-protected CSV feed and lists the hotels per city. *Python, Django, pytest*
-- **[Blog-Login](https://github.com/Sezgin3880/Blog-Login)**: blog with sign-up, login and bcrypt-hashed passwords. *PHP, MySQL*
-
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/sezgin-karaduman)
