@@ -33,10 +33,8 @@ Most of this code lives in private company repositories.
 
 ## Public projects
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [Integrating-third-parties](https://github.com/Sezgin3880/Integrating-third-parties) | Imports cities and hotels from a password-protected CSV feed and lists the hotels per city | Python, Django, pytest |
-| [Blog-Login](https://github.com/Sezgin3880/Blog-Login) | Blog with sign-up, login and bcrypt-hashed passwords | PHP, MySQL |
+- **[Integrating-third-parties](https://github.com/Sezgin3880/Integrating-third-parties)**: imports cities and hotels from a password-protected CSV feed and lists the hotels per city. *Python, Django, pytest*
+- **[Blog-Login](https://github.com/Sezgin3880/Blog-Login)**: blog with sign-up, login and bcrypt-hashed passwords. *PHP, MySQL*
 
 ## Contact
 
